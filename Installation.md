@@ -21,3 +21,4 @@ You can download `MLfood.py` [here](https://github.com/TuxML/ProjetIrma/releases
 Once Docker has been installed and `MLfood.py` has been downloaded, create a new directory to store the script. It will contains the "_Logs_" folder from the compilations made on Docker.
 
 #### TuxML - Compilation part, is ready to run.
+[Return Home](https://github.com/TuxML/ProjetIrma/wiki)
