@@ -105,11 +105,29 @@ With the `--tiny` option enable.
 
 ## How to (re-)compile a specific configuration?
 
+To (re-)compile a specific configuration, you can use the `--path` option from `MLfood.py`.<br />
+You can use it with the command:
+```
+./MLfood.py 1 --dev --path myconfig.config
+```
+
 ## Where is the code to instrument/investigate incremental compilation?
 
+To investigate more about the incremental compilation, you can go in `tuxml.py`. This is the script which run the compilation in incremental too.<br />
+If you want to run one or more incremental compilations, you can run the command:
+```
+./MLfood.py 1 1
+```
+The first "1" is the number of docker containers, the second "1" is the number of incremental compilations.
+When you do not precise the incremental number, it is set at 0. A mere compilation is launch on a container. But with the incremental parameter at "1", the Docker container will run a normal compilation, then "1" incremental.
+
+If you need 3 incremental compilations, you can increase the second number:
+```
+./MLfood.py 1 10
+```
+Here it will compile 11 times, one normal, then ten incremental each after the other.
+
 ## Let's say we want to launch a new campaign on another version of the Linux kernel. What's the impact on the overall code?
-
-
 
 
 [Return Home](https://github.com/TuxML/ProjetIrma/wiki)
