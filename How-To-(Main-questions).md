@@ -129,5 +129,6 @@ Here it will compile 11 times, one normal, then ten incremental each after the o
 
 ## Let's say we want to launch a new campaign on another version of the Linux kernel. What's the impact on the overall code?
 
+We do not know what will happen with a different Linux kernel, we need to try it.
 
 [Return Home](https://github.com/TuxML/ProjetIrma/wiki)
