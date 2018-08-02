@@ -1,3 +1,11 @@
+## Summary
+
+1. [Introduction](https://github.com/TuxML/ProjetIrma/wiki)
+2. [Installation](https://github.com/TuxML/ProjetIrma/wiki/Installation)
+3. Quick Start
+4. How To (Main questions)
+
+
 # Quick Start
 
 The script `MLfood.py` has plenty of possible usages and features, but in most cases you only want to start a bunch of compilations.
