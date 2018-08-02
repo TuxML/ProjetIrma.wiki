@@ -10,11 +10,19 @@
 ## How to use TUXML (in one command line)?
 
 To use TuxML in one commande line, you need to use `MLfood.py`, this is the script which run the compilation process and send the result to the database.$
-You can use it like:
+You can use it on a machine with Docker like:
 ```
 ./MLfood.py 100 --dev
 ```
 in order to run 100 new compilations on a machine with the development image.
+
+If you want to run TuxML on IGRIDA, you will need to run:
+```
+./master_spring.py --nm 20 --nc 20 --walltime 6:0:0 --nb-core 8
+```
+Here, `--nm` is for the number of machines to use, `--nc` is the number of compilations to run, `--walltime` is the limit of time and `--nb-core`, the number of core per machines to use.
+
+It will generate the script `spring.sh` and run it. If you want to repeat the action you can run `oarsub -S ./spring.sh`, it will run the exact same thing.
 
 Further information in the [Quick Start](https://github.com/TuxML/ProjetIrma/wiki/Quick-Start) and the [Manuals](https://github.com/TuxML/DocInterne/tree/master/Rapports%20S2%202017-2018), the [README.md](https://github.com/TuxML/ProjetIrma/blob/dev/README.md) and the `--help` `./MLfood.py --help`.
 
@@ -72,7 +80,28 @@ You debian image on IGRIDA is now up-to-date.
 
 ## How to pre-set some options (specialization)?
 
+To specialize the compiled kernel, you can edit the file [tuxml.config](https://github.com/TuxML/ProjetIrma/blob/dev/core/tuxml.config) to add pre-set options. See the issue [#98](https://github.com/TuxML/ProjetIrma/issues/98)<br />
+You can now update the Docker image and the IGRIDA image.
+
 ## How to compute make tinyconfig?
+
+To compile "tinyconfig" you need to do it manually.
+On docker:
+```
+sudo docker run -it tuxml/tuxmldebian:dev
+cd /TuxML/linux-4.13.3
+make tinyconfig
+cd ..
+cp linux-4.13.3/.config tiny.config
+./runandlog.py --path tiny.config
+```
+The script `runandlog.py` will run the compilation process and send the result to the database.
+
+An other option exist in TuxML, the possibility to make a random config (randconfig) mixed with the options of tinyconfig. To use it you can run only with Docker:
+```
+./MLfood.py 100 --dev --tiny
+```
+With the `--tiny` option enable.
 
 ## How to (re-)compile a specific configuration?
 
