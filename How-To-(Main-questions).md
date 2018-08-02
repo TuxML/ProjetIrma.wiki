@@ -60,7 +60,7 @@ module load veertuosa/0.0.1
 veertuosa_launch --name tuxml --image /temp_dd/igrida-fs1/alemasle/images/TuxMLDebian.qcow2 --persistent
 ssh-vm tuxml
 ```
-(Do not forget the --persistent to keep the changes)
+(Do not forget the --persistent to keep the changes) <br />
 You are now connected on the debian image on a virtual machine.
 
 You can now update the directory:
