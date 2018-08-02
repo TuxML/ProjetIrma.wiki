@@ -1,5 +1,10 @@
+Last updates:<br>
+README - June the 18th 2018<br>
+Prod docker image - June the 14th 2018 ( see https://github.com/TuxML/ProjetIrma/releases )
+
 ![](https://raw.githubusercontent.com/TuxML/ProjetIrma/master/informations/tuxml_logo_small.png)
 # Welcome to TuxML!
+
 
 ## Summary
 
@@ -7,6 +12,7 @@
 2. [Installation](https://github.com/TuxML/ProjetIrma/wiki/Installation)
 3. [Quick Start](https://github.com/TuxML/ProjetIrma/wiki/Quick-Start)
 4. [How To (Main questions)](https://github.com/TuxML/ProjetIrma/wiki/How-To-(Main-questions))
+5. [Details ont main scripts](https://github.com/TuxML/ProjetIrma/wiki/Details-on-main-scripts/)
 
 # **Introduction**
 
