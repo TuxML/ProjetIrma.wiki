@@ -1,3 +1,10 @@
+## Summary
+
+1. [Introduction](https://github.com/TuxML/ProjetIrma/wiki)
+2. Installation
+3. [Quick Start](https://github.com/TuxML/ProjetIrma/wiki/Quick-Start)
+4. How To (Main questions)
+
 # Installation
 
 If you want to prepare your machine to use TuxML and mass compilation, you will need `Docker` and `MLfood.py`.
