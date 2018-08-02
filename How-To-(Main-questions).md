@@ -4,6 +4,7 @@
 2. [Installation](https://github.com/TuxML/ProjetIrma/wiki/Installation)
 3. [Quick Start](https://github.com/TuxML/ProjetIrma/wiki/Quick-Start)
 4. How To (Main questions)
+5. [Details on main scripts](https://github.com/TuxML/ProjetIrma/wiki/Details-on-main-scripts)
 
 # **How To (Main questions)**
 
