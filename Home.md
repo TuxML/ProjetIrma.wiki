@@ -1,6 +1,6 @@
 Last updates:<br>
-README - June the 18th 2018<br>
-Prod docker image - June the 14th 2018 ( see https://github.com/TuxML/ProjetIrma/releases )
+README - August the 3rd 2018<br>
+Prod docker image - August the 3rd 2018 ( see https://github.com/TuxML/ProjetIrma/releases )
 
 ![](https://raw.githubusercontent.com/TuxML/ProjetIrma/master/informations/tuxml_logo_small.png)
 # Welcome to TuxML!
