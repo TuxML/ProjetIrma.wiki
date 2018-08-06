@@ -22,5 +22,7 @@ The database we use contains 27 columns but we use only around 10 of them. Among
 * compressed_sizes: There are 18 compressed sizes which are vmlinux, bzlinux, and vmlinux.bin compressed with all the six way of compress (bz2, gzip, LZO, LZ4, LZMA, XZ).
 * core_used: The number of core used to compile, may be useful to compute the time for instance
 
+Find the [Database](http://148.60.11.195/) here.<br />
+Admin access [here](http://148.60.11.195/phpmyadmin) (for TuxML main developers)
 
 [Return Home](https://github.com/TuxML/ProjetIrma/wiki)
