@@ -10,12 +10,13 @@
 
 ## How to use TUXML (in one command line)?
 
-To use TuxML in one commande line, you need to use `MLfood.py`, this is the script which run the compilation process and send the result to the database.$
+To use TuxML in one commande line, you need to use `MLfood.py`, this is the script which run the compilation process and send the result to the database.
 You can use it on a machine with Docker like:
 ```
 ./MLfood.py 100 --dev
 ```
 in order to run 100 new compilations on a machine with the development image.
+All the compilations launch are sent to the same "prod" database.
 
 If you want to run TuxML on IGRIDA, you will need to run:
 ```
