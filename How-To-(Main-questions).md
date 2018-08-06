@@ -135,10 +135,13 @@ You can use the script `kernel2csv.py` to make incremental compilations which ar
 
 After the script finished to compile the number asked, it will launch a comparison with the help of `flash_compare.py`. It compare each incremental with their non-incremental version and gives the mean of all the comparison in size and time.
 
-`flash_compare.py` can be used alone too.
+`flash_compare.py` can be used alone too, this is the script which make comparisons of time and size.
 
 ## Let's say we want to launch a new campaign on another version of the Linux kernel. What's the impact on the overall code?
 
 We do not know what will happen with a different Linux kernel, we need to try it.
+To do this, you will need to download the [Linux Kernel](https://www.kernel.org/) you want to try and add the full folder "linux-X.XX" in the `BuildImageInter` instead of "linux-4.13.3", then you replace [this line ](https://github.com/TuxML/ProjetIrma/blob/master/TPDIM.py#L143) by the name of your new Linux kernel folder.
+
+Once it is done, you can rebuild the image with `TPDIM.py`.
 
 [Return Home](https://github.com/TuxML/ProjetIrma/wiki)
