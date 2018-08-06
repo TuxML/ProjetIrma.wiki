@@ -129,6 +129,14 @@ If you need 3 incremental compilations, you can increase the second number:
 ```
 Here it will compile 11 times, one normal, then ten incremental each after the other.
 
+### Incremental analysis
+
+You can use the script `kernel2csv.py` to make incremental compilations which are used to be compared to their non incremental version. When you run `./kernel2csv.py 1`, it will create a folder in `compare/` that contains the config file `.config`, all versions of the kernels compiled in incremental way and in a basic way.
+
+After the script finished to compile the number asked, it will launch a comparison with the help of `flash_compare.py`. It compare each incremental with their non-incremental version and gives the mean of all the comparison in size and time.
+
+`flash_compare.py` can be used alone too.
+
 ## Let's say we want to launch a new campaign on another version of the Linux kernel. What's the impact on the overall code?
 
 We do not know what will happen with a different Linux kernel, we need to try it.
