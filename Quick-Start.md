@@ -5,6 +5,7 @@
 3. Quick Start
 4. [How To (Main questions)](https://github.com/TuxML/ProjetIrma/wiki/How-To-(Main-questions))
 5. [Details on main scripts](https://github.com/TuxML/ProjetIrma/wiki/Details-on-main-scripts)
+6. [Database](https://github.com/TuxML/ProjetIrma/wiki/Database)
 
 # **Quick Start**
 
