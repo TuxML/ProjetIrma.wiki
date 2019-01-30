@@ -19,9 +19,7 @@ This command will show you all the docker container which is running on your com
 We are going to need 2 terminal : 
 * One on your machine in the repository where you have scriptBootKernel.sh and init (A)
 * And one on the docker container (B), to start the docker container, do:
-   "docker run -it tuxml/tuxmldebian:prod"
-
-![docker_run](https://user-images.githubusercontent.com/39120318/48430270-374d5080-e76f-11e8-96db-13971b1cc92f.png)
+   "docker run -it tuxml/tuxml:dev"
 
 Now we are in the docker container, but as you can see, there aren't scriptBootKernel.sh and init, it's totally normal, we didn't put them in the container, so we need to add them manually, do with (A)
    "docker cp scriptBootKernel.sh CONTAINER_ID:/"
