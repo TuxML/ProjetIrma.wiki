@@ -1,3 +1,4 @@
+![TuxML's logo](https://raw.githubusercontent.com/TuxML/ProjetIrma/master/miscellaneous/informations/tuxml_logo.png)
 # Why TuxML?
 
 **TuxML** stands for **Tux and Machine Learning (ML)**, Machine Learning applied to the options of Linux kernel configurations.
