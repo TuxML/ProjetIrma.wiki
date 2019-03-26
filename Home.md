@@ -5,4 +5,4 @@ The Linux kernel has near 14 000 options allowing to provide an infinity of diff
 
 # Table of contents
 
-<iframe src="_Sidebar.md"></iframe>
+<iframe src="https://github.com/TuxML/ProjetIrma/wiki/_Sidebar.md"></iframe>
