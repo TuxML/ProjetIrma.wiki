@@ -7,12 +7,9 @@ The Linux kernel has near 14 000 options allowing to provide an infinity of diff
 
 The wiki is separated in x part :
 
-- [Home page](https://github.com/TuxML/ProjetIrma/wiki)
-- [Get started](https://github.com/TuxML/ProjetIrma/wiki#get-started)
+- [Get started](https://github.com/TuxML/ProjetIrma/wiki/Get-started)
 - ???
 - [Developers' documentation](https://github.com/TuxML/ProjetIrma/wiki/index_developers_doc)
 - [Developers' choices and reports](https://github.com/TuxML/ProjetIrma/wiki/index_developers_report)
 
 You can also navigate inside the wiki by using the sidebar.
-
-# Get started
