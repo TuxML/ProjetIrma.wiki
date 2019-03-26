@@ -6,7 +6,7 @@ choices or researches made when contributing to the project.
 ## How to add another report
 
 1. Create an md report inside the developers_report directory, following the 
-guidelines that you can find [here](How_to.md).
+guidelines that you can find [here](https://github.com/TuxML/ProjetIrma/wiki/How_to_developers_report).
 2. Add it at the top of the following report list, with a link to the report.
 
 Example : `[YY_MM_DD] name` or in markdown `- [\[YY_MM_DD\] name](link_to_the_report.md)`
