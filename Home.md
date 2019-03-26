@@ -5,10 +5,10 @@ The Linux kernel has near 14 000 options allowing to provide an infinity of diff
 
 # Table of contents
 
-The wiki is separated in x part :
+The wiki is separated in 4 main part :
 
 - [Get started](https://github.com/TuxML/ProjetIrma/wiki/Get_started)
-- ???
+- [Users' documentation](https://github.com/TuxML/ProjetIrma/wiki/User_documentation)
 - [Developers' documentation](https://github.com/TuxML/ProjetIrma/wiki/index_developers_doc)
 - [Developers' choices and reports](https://github.com/TuxML/ProjetIrma/wiki/index_developers_report)
 
