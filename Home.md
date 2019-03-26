@@ -5,4 +5,13 @@ The Linux kernel has near 14 000 options allowing to provide an infinity of diff
 
 # Table of contents
 
-<iframe src="https://github.com/TuxML/ProjetIrma/wiki/_Sidebar.md"></iframe>
+The wiki is separated in x part :
+
+- [Get started](#wiki-get-started)
+- ???
+- [Developers' documentation]()
+- [Developers' choices and reports]()
+
+You can also navigate inside the wiki by using the sidebar.
+
+# Get started
