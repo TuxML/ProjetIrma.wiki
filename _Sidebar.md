@@ -1,1 +1,1 @@
-<div class="tip" markdown="1">Have **fun!**</div>
+<span style="display:block" class="note">It **works!**</span>
