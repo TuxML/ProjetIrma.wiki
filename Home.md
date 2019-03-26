@@ -9,8 +9,8 @@ The wiki is separated in x part :
 
 - [Get started](#wiki-get-started)
 - ???
-- [Developers' documentation]()
-- [Developers' choices and reports]()
+- [Developers' documentation](#)
+- [Developers' choices and reports](developers_report/index.md)
 
 You can also navigate inside the wiki by using the sidebar.
 
