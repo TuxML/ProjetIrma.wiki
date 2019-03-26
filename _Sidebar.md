@@ -1,5 +1,5 @@
 - [Home page](https://github.com/TuxML/ProjetIrma/wiki)
-- [Get started](https://github.com/TuxML/ProjetIrma/wiki#get-started)
+- [Get started](https://github.com/TuxML/ProjetIrma/wiki/Get_started)
 - ???
 - [Developers' documentation](https://github.com/TuxML/ProjetIrma/wiki/index_developers_doc)
 - [Developers' choices and reports](https://github.com/TuxML/ProjetIrma/wiki/index_developers_report)
