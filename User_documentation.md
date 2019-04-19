@@ -31,27 +31,41 @@ The goal of this tutorial is to use the docker container in order to build a spe
 kernel configuration, in order to do that we need to manipulate the container.
 
 First of all we need to install the docker image locally if it isn't done yet.
-using this command you can download the image: python3 kernel_generator.py --tiny
+using this command you can download the image: 
+```sh 
+$ python3 kernel_generator.py 1 --tiny 
+```
 
 first we need to run the container based on the tuxml/tuxml:prod, then copy the file, you can use this command to run a container:
+```sh
+$ docker run -it tuxml/tuxml:prod
+```
 
-docker run -it tuxml/tuxml:prod
-
-(to list all images use: "docker images" or "docker image ls" -> same output)
+(to list all images use: ```
+$ docker images``` or ```$ docker image ls``` -> same output)
 
 this will open you a shell inside the container, from that point you could exit the container to start it again then copy then attach.
 or you could simply open another terminal, list the running containers, and then copy your file in the right one.
 
 - open another terminal
-- use "docker container ls" to find your container's id or alias (funny two words names).
-- then: "docker cp <file> <container-id>:/<rest of the path>" so as an example: "docker cp .config objective_montalcini:/linux-4.13.3/.config"
+- use ``` $ docker container ls``` to find your container's id or alias (funny two words names).
+- then: ```$ docker cp <file> <container-id>:/<rest of the path>``` 
+
+so as an example: 
+```sh
+$ docker cp .config objective_montalcini:/linux-4.13.3/.config
+```
 
 The other method (one terminal):
 
 - exit the shell with the "exit" command.
-- restart the container, to know which one it is use "docker container ls -a", once you find it use: "docker restart <container-id>"
-- then: "docker cp <file> <container-id>:/<rest of the path>" so as an example: "docker cp .config objective_montalcini:/TuxML/linux-4.13.3/.config"
+- restart the container, to know which one it is use ```$ docker container ls -a```, once you find it use: ```$ docker restart <container-id>```
+- then: ```$ docker cp <file> <container-id>:/<rest of the path>``` 
 
+so as an example:
+```sh
+$ docker cp .config objective_montalcini:/TuxML/linux-4.13.3/.config"
+```
 
 and then do what you have to do, that is installing dependencies through apt or using make on the kernel to see what happens.
 
