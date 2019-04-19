@@ -53,16 +53,14 @@ or you could simply open another terminal, list the running containers, and then
 
 so as an example: 
 ```sh
-$ docker cp .config objective_montalcini:/linux-4.13.3/.config
+$ docker cp .config objective_montalcini:/TuxML/linux-4.13.3/.config
 ```
 
 The other method (one terminal):
-
 - exit the shell with the "exit" command.
-- restart the container, to know which one it is use ```$ docker container ls -a```, once you find it use: ```$ docker restart <container-id>```
+- restart the container, to know which one it is used ```$ docker container ls -a```, once you find it use: ```$ docker restart <container-id>```
 - then: ```$ docker cp <file> <container-id>:/<rest of the path>``` 
-
-so as an example:
+Example:
 ```sh
 $ docker cp .config objective_montalcini:/TuxML/linux-4.13.3/.config"
 ```
