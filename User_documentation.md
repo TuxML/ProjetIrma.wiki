@@ -50,7 +50,7 @@ The other method (one terminal):
 
 - exit the shell with the "exit" command.
 - restart the container, to know which one it is use "docker container ls -a", once you find it use: "docker restart <container-id>"
-- then: "docker cp <file> <container-id>:/<rest of the path>" so as an example: "docker cp .config objective_montalcini:/linux-4.13.3/.config"
+- then: "docker cp <file> <container-id>:/<rest of the path>" so as an example: "docker cp .config objective_montalcini:/TuxML/linux-4.13.3/.config"
 
 
 and then do what you have to do, that is installing dependencies through apt or using make on the kernel to see what happens.
