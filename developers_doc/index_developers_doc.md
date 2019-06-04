@@ -1,1 +1,1 @@
-[Reuse the code : Manual](files/Reuse_The_Code_Manual.pdf "Reuse the code manual")
+[Reuse the code : Manual](index_developers_doc/Reuse_The_Code_Manual.pdf "Reuse the code manual")
