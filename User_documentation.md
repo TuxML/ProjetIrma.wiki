@@ -14,15 +14,15 @@ Table of content :
 
 ## Python script entry point : kernel_generator.py
 
-TODO
+Work in progress
 
 ## Sample generation workflow
 
-TODO
+Work in progress
 
 ## Database structure : what do we retrieve?
 
-TODO
+Work in progress
 
 ## Advanced use case: Compilation inside Docker Tuxml
 
