@@ -4,7 +4,7 @@ In this page, you will find all useful details for an user to go further in this
 project use. If you want to learn more or to help, we advise you to read the
 developers documentation afterward.
 
-Here is our [User manual](files/User_Manual.pdf "User Manual PDF").
+All the information below can be found in our [User manual](files/User_Manual.pdf "User Manual PDF").
 
 Table of content :
 
