@@ -4,7 +4,8 @@ In this page, you will find all useful details for an user to go further in this
 project use. If you want to learn more or to help, we advise you to read the
 developers documentation afterward.
 
-Firstly, you can check our [User manual](files/User_Manual.pdf "User Manual PDF")
+Firstly, you can check our <a target='_blank' href={require('files/User_Manual.pdf')}>PDF Doc</a>
+[User manual](files/User_Manual.pdf "User Manual PDF")
 
 Table of content :
 
