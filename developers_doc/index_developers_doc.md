@@ -1,1 +1,1 @@
-TODO
+[Reuse the code : Manual](developers_doc/Reuse_The_Code_Manual.pdf "Reuse the code manual")
