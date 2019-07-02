@@ -11,10 +11,69 @@ Table of content :
 - [Python script entry point : kernel_generator.py](#python-script-entry-point--kernel_generatorpy)
 - [Sample generation workflow](#sample-generation-workflow)
 - [Database structure : what do we retrieve?](#database-structure--what-do-we-retrieve)
+- [Advanced use case: Compilation inside Docker Tuxml](#advanced-use-case--compilation-inside-docker-tuxml)
 
 ## Python script entry point : kernel_generator.py
+### 1. Goals and functionalities
 
-Work in progress
+- This standalone script is a way for the user to use this project with ease,
+without any need to go through all the project and understand everything.
+- This script provides to the user a simpler usage of our docker image, by
+managing all by himself the fetch and building, providing also a way to use different
+versions of the Linux kernel (this part is still in development and we can’t assure
+that every single Linux kernel version 4.x.x will work at the moment), while also
+providing a way to use the stable (prod) or the latest (dev) version of the image.
+- This script also gives an easy way to the user to test a specific Linux config
+file and fetch its compilation logs, to compile a whole bunch of random config or
+to simply check if the project should not crash on your system.
+
+### 2. How to use it
+```
+$ ./kernel_generator.py --help
+usage: kernel_generator.py [-h] [--dev] [--local] [--tiny] [--config CONFIG]
+                           [--linux4_version LINUX4_VERSION] [--logs LOGS]
+                           [-s] [--unit_testing] [-n NUMBER_CPU]
+                           [nbcontainer] [incremental]
+
+positional arguments:
+  nbcontainer          Provide the number of container to run. Have to be
+                       over 0.
+  incremental          Optional. Provide the number of additional incremental
+                       compilation. Have to be 0 or over.
+
+optional arguments:
+  -h, --help           Show this help message and exit
+  --dev                Use the image with dev tag instead of prod's one.
+  --local              Don't try to update the image to run, i.e. use the local
+                       version.
+  --tiny               Use Linux tiny configuration. Incompatible with
+                       --config argument.
+  --config CONFIG      Give a path to specific configuration file.
+                       Incompatible with --tiny argument.
+  --linux4_version LINUX4_VERSION
+                       Optional. Give a specific linux4 version to compile.
+                       Note that it's local, will take some time to download
+                       the kernel after compiling, and that the image used to
+                       compile it will be deleted afterward.
+  --logs LOGS          Optional. Save the logs to the specified path.
+  -s, --silent         Prevent printing on standard output when compiling.
+                       Will still display the feature warnings.
+  --unit_testing       Optional. Run the unit testing of the compilation
+                       script. Prevent any compilation to happen. Will
+                       disable --tiny, --config, --linux4_version, --silent,
+                       --fetch_kernel and incremental feature during runtime.
+  -n NUMBER_CPU, --number_cpu NUMBER_CPU
+                       Optional. Specify the number of cpu cores to use while
+                       compiling. Useful if your computer can't handle the
+                       process at full power.
+```
+Here are some examples to get you started:
+- A simple compilation: `kernel_generator.py` (nothing else !)
+- With unit testing : `kernel_generator.py –unit-testing`
+- With a custom .config file: `kernel_generator.py –config <path/to/.config>`
+- Running 100 compilations on 2 cpu cores: `kernel_generator.py 100 -n 2` or
+`kernel_generator.py 100 –number_cpu 2`
+- Running 4 compilations on 16 cpu cores with kernel version 4.15.1: `kernel_generator.py 4 -n 16 –linux4_version 15.1`
 
 ## Sample generation workflow
 
@@ -22,7 +81,23 @@ Work in progress
 
 ## Database structure : what do we retrieve?
 
-Work in progress
+In order to work, the TuxML project needs an access to the internet, and
+more specifically to the database server holding all the data.
+
+![database](https://user-images.githubusercontent.com/39162570/60503042-3e55ae80-9cbf-11e9-9478-eb491176f398.png)
+
+Above is a graph showing those data. As you can see the only things
+concerning your hardware is your machine’s CPU, RAM and Storage type (HDD,
+SDD ...) in the hardware_environment table. As for the software environment we
+save on which Os and Kernel version it was done (in the software_environment).
+The rest of the fields should stay consistent across all rows because those data are
+gathered inside the container.
+
+Now about the data needed for the machine learning process, all of them
+are contained in the 3 remaining tables (compilations, boot and incrementals com-
+pilations relations), here we save everything related to the time taken to compile
+the configuration, the config file and even the compressed kernel sizes. All of this
+will help to predict some aspects of the kernel depending on the configuration.
 
 ## Advanced use case: Compilation inside Docker Tuxml
 
