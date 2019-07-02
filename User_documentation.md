@@ -11,7 +11,7 @@ Table of content :
 - [Python script entry point : kernel_generator.py](#python-script-entry-point--kernel_generatorpy)
 - [Sample generation workflow](#sample-generation-workflow)
 - [Database structure : what do we retrieve?](#database-structure--what-do-we-retrieve)
-- [Advanced use case: Compilation inside Docker Tuxml](#advanced-use-case--compilation-inside-docker-tuxml)
+- [Advanced use case : Compilation inside Docker Tuxml](#advanced-use-case--compilation-inside-docker-tuxml)
 
 ## Python script entry point : kernel_generator.py
 ### 1. Goals and functionalities
@@ -99,7 +99,7 @@ pilations relations), here we save everything related to the time taken to compi
 the configuration, the config file and even the compressed kernel sizes. All of this
 will help to predict some aspects of the kernel depending on the configuration.
 
-## Advanced use case: Compilation inside Docker Tuxml
+## Advanced use case : Compilation inside Docker Tuxml
 
 (Related to issue [#140](https://github.com/TuxML/ProjetIrma/issues/140))
 TODO: maybe add some screenshots
