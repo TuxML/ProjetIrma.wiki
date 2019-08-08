@@ -102,7 +102,7 @@ save on which Os and Kernel version it was done (in the software_environment).
 The rest of the fields should stay consistent across all rows because those data are
 gathered inside the container.
 
-One table is missing on the above graph for it had been added afterward, the 'sizes' table that contains the output of some bash commands to get extra information concerning the size of the kernel. Table content : 
+One table is missing on the above graph for it had been added afterward, the 'sizes' table that contains the output of some bash commands to get extra information concerning the size of the kernel (with --checksize option). Table content : 
 - 'cid' (primary) referring to cid in 'compilations'
 - 'size_vmlinux' -> output of 'size vmlinux' command (text)
 - 'nm_size_vmlinux' -> output of 'nm --size -r vmlinux' (LONGBLOB)
