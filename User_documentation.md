@@ -102,9 +102,8 @@ One table is missing on the above graph for it had been added afterward, the 'si
 [Here is some more information about these commands](https://elinux.org/Kernel_Size_Tuning_Guide#Measuring_the_kernel)
 
 Now about the data needed for the machine learning process, all of them
-are contained in the 3 remaining tables (compilations, boot and incrementals com-
-pilations relations), here we save everything related to the time taken to compile
-the configuration, the config file and even the compressed kernel sizes. All of this
+are contained in the 4 remaining tables (compilations, boot, sizes and incrementals compilations relations), here we save everything related to the time taken to compile
+the configuration, the config file, different size measurements and even the compressed kernel sizes. All of this
 will help to predict some aspects of the kernel depending on the configuration.
 
 ## Advanced use case : Compilation inside Docker Tuxml
