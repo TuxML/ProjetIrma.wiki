@@ -30,42 +30,51 @@ to simply check if the project should not crash on your system.
 ### 2. How to use it
 ```
 $ ./kernel_generator.py --help
-usage: kernel_generator.py [-h] [--dev] [--local] [--tiny] [--config CONFIG]
+usage: kernel_generator.py [-h] [--boot] [--checksize] [--dev] [--local]
+                           [--tiny] [--config CONFIG] [--seed SEED]
                            [--linux4_version LINUX4_VERSION] [--logs LOGS]
                            [-s] [--unit_testing] [-n NUMBER_CPU]
                            [nbcontainer] [incremental]
 
 positional arguments:
-  nbcontainer          Provide the number of container to run. Have to be
-                       over 0.
-  incremental          Optional. Provide the number of additional incremental
-                       compilation. Have to be 0 or over.
+  nbcontainer           Provide the number of container to run. Have to be
+                        over 0.
+  incremental           Optional. Provide the number of additional incremental
+                        compilation. Have to be 0 or over.
 
 optional arguments:
-  -h, --help           Show this help message and exit
-  --dev                Use the image with dev tag instead of prod's one.
-  --local              Don't try to update the image to run, i.e. use the local
-                       version.
-  --tiny               Use Linux tiny configuration. Incompatible with
-                       --config argument.
-  --config CONFIG      Give a path to specific configuration file.
-                       Incompatible with --tiny argument.
+  -h, --help            show this help message and exit
+  --dev                 Use the image with dev tag instead of prod's one.
+  --local               Don't try update the image to run, i.e. use the local
+                        version.
+  --tiny                Use Linux tiny configuration. Incompatible with
+                        --config argument.
+  --boot                Optional. Try to boot the kernel after compilation if
+                        the compilation has been successful
+  --checksize           Optional. Compute additional size measurements on the
+                        kernel and send the results to the 'sizes' table (can
+                        be heavy).
+  --config CONFIG       Give a path to specific configuration file.
+                        Incompatible with --tiny argument.
+  --seed SEED           Give a path to a specific seed options file. These
+                        options will be activated before the others are
+                        randomly chosen. The file will replace tuxml.config
   --linux4_version LINUX4_VERSION
-                       Optional. Give a specific linux4 version to compile.
-                       Note that it's local, will take some time to download
-                       the kernel after compiling, and that the image used to
-                       compile it will be deleted afterward.
-  --logs LOGS          Optional. Save the logs to the specified path.
-  -s, --silent         Prevent printing on standard output when compiling.
-                       Will still display the feature warnings.
-  --unit_testing       Optional. Run the unit testing of the compilation
-                       script. Prevent any compilation to happen. Will
-                       disable --tiny, --config, --linux4_version, --silent,
-                       --fetch_kernel and incremental feature during runtime.
+                        Optional. Give a specific linux4 version to compile.
+                        Note that its local, will take some time to download
+                        the kernel after compiling, and that the image use to
+                        compile it will be deleted afterward.
+  --logs LOGS           Optional. Save the logs to the specified path.
+  -s, --silent          Prevent printing on standard output when compiling.
+                        Will still display the feature warning.
+  --unit_testing        Optional. Run the unit testing of the compilation
+                        script. Prevent any compilation to happen. Will
+                        disable --tiny, --config, --linux4_version, --silent,
+                        --fetch_kernel and incremental feature during runtime.
   -n NUMBER_CPU, --number_cpu NUMBER_CPU
-                       Optional. Specify the number of cpu cores to use while
-                       compiling. Useful if your computer can't handle the
-                       process at full power.
+                        Optional. Specify the number of cpu cores to use while
+                        compiling.Useful if your computer can't handle the
+                        process at full power.
 ```
 Here are some examples to get you started:
 - A simple compilation: `kernel_generator.py` (nothing else !)
