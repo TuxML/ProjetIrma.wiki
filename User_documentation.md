@@ -96,8 +96,9 @@ gathered inside the container.
 One table is missing on the above graph for it had been added afterward, the 'sizes' table that contains the output of some bash commands to get extra information concerning the size of the kernel. Table content : 
 - 'cid' (primary) referring to cid in 'compilations'
 - 'size_vmlinux' -> output of 'size vmlinux' command (text)
-- 'nm_size_vmlinux' -> output of 'nm --size -r vmlinux' (BLOB)
-- 'size_builtin' -> output of 'size */built-in.o' (BLOB)
+- 'nm_size_vmlinux' -> output of 'nm --size -r vmlinux' (LONGBLOB)
+- 'size_builtin' -> output of 'size */built-in.o' (LONGBLOB)
+[Here is some more information about these commands](https://elinux.org/Kernel_Size_Tuning_Guide#Measuring_the_kernel)
 
 Now about the data needed for the machine learning process, all of them
 are contained in the 3 remaining tables (compilations, boot and incrementals com-
