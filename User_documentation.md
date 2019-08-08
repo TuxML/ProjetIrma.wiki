@@ -98,6 +98,7 @@ One table is missing on the above graph for it had been added afterward, the 'si
 - 'size_vmlinux' -> output of 'size vmlinux' command (text)
 - 'nm_size_vmlinux' -> output of 'nm --size -r vmlinux' (LONGBLOB)
 - 'size_builtin' -> output of 'size */built-in.o' (LONGBLOB)
+
 [Here is some more information about these commands](https://elinux.org/Kernel_Size_Tuning_Guide#Measuring_the_kernel)
 
 Now about the data needed for the machine learning process, all of them
